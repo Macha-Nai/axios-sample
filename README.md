@@ -1,5 +1,5 @@
 # Axiosのセットアップ
-// api/axios.js
+```api/axios.js
 import axios from 'axios';
 
 const api = axios.create({
@@ -34,9 +34,10 @@ function App() {
 }
 
 export default App;
+```
 
 # 共通フォームコンポーネント
-// components/ExpenseForm.jsx
+```components/ExpenseForm.jsx
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import api from '../api/axios';
@@ -168,9 +169,10 @@ function ExpenseForm({ expenseId = null, mode = 'create' }) {
 }
 
 export default ExpenseForm;
+```
 
 # 登録ページ
-// pages/ExpenseCreate.jsx
+```pages/ExpenseCreate.jsx
 import React from 'react';
 import ExpenseForm from '../components/ExpenseForm';
 
@@ -183,9 +185,10 @@ function ExpenseCreate() {
 }
 
 export default ExpenseCreate;
+```
 
 # 編集ページ
-// pages/ExpenseEdit.jsx
+```pages/ExpenseEdit.jsx
 import React from 'react';
 import { useParams } from 'react-router-dom';
 import ExpenseForm from '../components/ExpenseForm';
@@ -201,9 +204,10 @@ function ExpenseEdit() {
 }
 
 export default ExpenseEdit;
+```
 
 # リストページ
-// pages/ExpenseList.jsx
+```pages/ExpenseList.jsx
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import api from '../api/axios';
@@ -285,3 +289,4 @@ function ExpenseList() {
 }
 
 export default ExpenseList;
+```
